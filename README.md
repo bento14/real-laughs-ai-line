@@ -1,6 +1,8 @@
 # One Line, Real Laughs: Life With AI Assistants
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589.svg)](https://make.fun/competitions/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+[![Rank](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/bento14/real-laughs-ai-line/rank.svg)](https://make.fun/competitions/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+[![Reward](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/bento14/real-laughs-ai-line/reward.svg)](https://make.fun/competitions/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3](https://img.shields.io/badge/Python-3-blue.svg)](main.py)
 
